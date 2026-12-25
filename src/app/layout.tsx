@@ -26,12 +26,26 @@ export const metadata: Metadata = {
     title: "RedDrizzle Tech",
     description:
       "Building digital experiences that grow businesses. Web design & development in Pune.",
+    images: [
+      {
+        url: "/brand/reddrizzle-logo.webp",
+        width: 2000,
+        height: 2000,
+        alt: "RedDrizzle Tech",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "RedDrizzle Tech",
     description: "Building digital experiences that grow businesses.",
+    images: ["/brand/reddrizzle-logo.webp"],
   },
+  icons: {
+    icon: [{ url: "/brand/favicon-32.png", sizes: "32x32", type: "image/png" }],
+    apple: [{ url: "/brand/apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+
   robots: {
     index: true,
     follow: true,
@@ -56,7 +70,10 @@ export default function RootLayout({
       addressCountry: "IN",
     },
     sameAs: ["https://instagram.com/reddrizzle_tech"],
+    logo: `${siteUrl}/brand/reddrizzle-logo.webp`,
+    image: `${siteUrl}/brand/reddrizzle-logo.webp`,
   };
+
 
   return (
     <html lang="en" className="h-full antialiased">

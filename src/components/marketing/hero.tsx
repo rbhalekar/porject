@@ -17,7 +17,9 @@ export function HomeHero() {
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl"
         >
-          <Logo href={null} size="lg" className="mb-8 block" />
+          <div className="mb-8">
+            <Logo href={null} size="lg" priority className="drop-shadow-sm" />
+          </div>
           <h1 className="font-display text-4xl leading-[1.08] font-semibold tracking-tight text-navy sm:text-5xl md:text-6xl dark:text-foreground">
             Building Digital Experiences That Grow Businesses.
           </h1>

@@ -6,8 +6,11 @@ export function SiteFooter() {
     <footer className="mt-auto border-t border-border bg-navy text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="space-y-4">
-          <Logo href="/" className="text-white [&_.text-brand]:text-[#ff6b70] [&_span]:text-white/80" />
+          <div className="inline-flex rounded-md bg-white p-1.5">
+            <Logo href="/" size="sm" />
+          </div>
           <p className="max-w-sm text-sm leading-relaxed text-white/75">
+
             We build websites that grow businesses online. Based in Pune, Maharashtra,
             India.
           </p>
